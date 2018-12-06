@@ -2,9 +2,9 @@
 
 All releases are listed on https://github.com/wildfly/wildfly-core/releases[GitHub releases].
 
-WildFly Core uses a time-boxed release schedule with a new version released *every 2 weeks* for ongoing development (`Alpha` releases).
+WildFly Core uses a time-boxed release schedule with a new version released *every 2 weeks* for ongoing development (`Beta` releases).
 
-Other important releases (`Beta`, `CR` and `GA`) will be delivered within or in addition to the time-boxed releases.
+Other important releases (`CR` and `Final`) will be delivered within or in addition to the time-boxed releases.
 
 # Time-boxed releases
 
