@@ -12,7 +12,7 @@ WildFly Core will be released the *1^st^ and 3^rd^ Wednesday of every month (cir
 
 # Additional releases
 
-In addition to the predictable time-boxed releases, there will be releases for _Beta_, _CR_ and _GA_ versions that  might depend on WildFly's own schedule.
+In addition to the predictable time-boxed releases, there will be releases for _CR_ and _Final_ versions that  might depend on WildFly's own schedule.
 
 The date of these releases will be notified in advance on the http://lists.jboss.org/pipermail/wildfly-dev/[wildfly-dev mailing list] so that users and developers know in advance the important dates for theses releases:
 
